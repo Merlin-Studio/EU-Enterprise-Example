@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_by": "merlin",
-  "generated_at": "2026-11-29T03:56:11Z",
+  "generated_at": "2026-12-01T04:27:25Z",
   "fabric_version": "v60.0.0",
   "spec_fingerprint": "ee114d43c914b2427cc393dbfebc138b4a637ebc2d097065909d183188c5fd2d",
   "task_id": "gcp-eu-enterprise-example",
